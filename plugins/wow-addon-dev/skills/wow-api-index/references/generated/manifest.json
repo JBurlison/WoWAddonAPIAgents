@@ -28,8 +28,8 @@
     },
     "forever": {
       "branch": "forever",
-      "commit": "734f065329cff4992835b01a84f210a297db91b6",
-      "version": "1.60.1.71037",
+      "commit": "d9c22e32cb240afb82bb2ecefbb78ef935333f59",
+      "version": "1.60.1.71139",
       "sourceFiles": 642,
       "records": 10260,
       "kinds": {
@@ -46,8 +46,8 @@
     },
     "classic": {
       "branch": "classic",
-      "commit": "e171ae99b8e582ce9547bd8fc87054fe2e348f20",
-      "version": "5.5.4.71060",
+      "commit": "b440d809126599ab29ce7a85cb4be18266d48883",
+      "version": "5.5.4.71089",
       "sourceFiles": 533,
       "records": 7435,
       "kinds": {
