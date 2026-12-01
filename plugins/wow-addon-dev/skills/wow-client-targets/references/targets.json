@@ -19,32 +19,32 @@
     },
     "forever": {
       "branch": "forever",
-      "commit": "734f065329cff4992835b01a84f210a297db91b6",
-      "version": "1.60.1.71037",
+      "commit": "d9c22e32cb240afb82bb2ecefbb78ef935333f59",
+      "version": "1.60.1.71139",
       "interface": 16001,
       "interfaceEvidence": "Derived from version.txt (major*10000 + minor*100 + patch); confirm with select(4, GetBuildInfo()) in the target client.",
-      "verifiedAt": "2026-11-23T21:31:47.760Z",
-      "fingerprint": "6928d41073628471c03d8ceeba786d96a4b7074fc5727440989b65c35b8b48ab",
+      "verifiedAt": "2026-11-30T22:43:17.551Z",
+      "fingerprint": "c4c6c0b950ff7ac3528631ec31907f8df52b2335679f8cdec43225fa7680f415",
       "verification": "Source inventory and version verified; API availability requires per-feature verification including client load conditions.",
       "sources": {
-        "version": "https://github.com/Gethe/wow-ui-source/blob/734f065329cff4992835b01a84f210a297db91b6/version.txt",
-        "api": "https://github.com/Gethe/wow-ui-source/tree/734f065329cff4992835b01a84f210a297db91b6/Interface/AddOns/Blizzard_APIDocumentationGenerated",
-        "ui": "https://github.com/Gethe/wow-ui-source/tree/734f065329cff4992835b01a84f210a297db91b6/Interface"
+        "version": "https://github.com/Gethe/wow-ui-source/blob/d9c22e32cb240afb82bb2ecefbb78ef935333f59/version.txt",
+        "api": "https://github.com/Gethe/wow-ui-source/tree/d9c22e32cb240afb82bb2ecefbb78ef935333f59/Interface/AddOns/Blizzard_APIDocumentationGenerated",
+        "ui": "https://github.com/Gethe/wow-ui-source/tree/d9c22e32cb240afb82bb2ecefbb78ef935333f59/Interface"
       }
     },
     "classic": {
       "branch": "classic",
-      "commit": "e171ae99b8e582ce9547bd8fc87054fe2e348f20",
-      "version": "5.5.4.71060",
+      "commit": "b440d809126599ab29ce7a85cb4be18266d48883",
+      "version": "5.5.4.71089",
       "interface": 50504,
       "interfaceEvidence": "Derived from version.txt (major*10000 + minor*100 + patch); confirm with select(4, GetBuildInfo()) in the target client.",
-      "verifiedAt": "2026-11-23T21:31:48.696Z",
-      "fingerprint": "8b48b540ed54830e506f3222bae5067842b255fdca15ccc2d1ddb5a1231b1406",
+      "verifiedAt": "2026-11-30T22:43:18.624Z",
+      "fingerprint": "c0a196125a0244df6ef5d2882031196b69b4a9f80237b8e4f510c81d85cd8b5c",
       "verification": "Source inventory and version verified; API availability requires per-feature verification including client load conditions.",
       "sources": {
-        "version": "https://github.com/Gethe/wow-ui-source/blob/e171ae99b8e582ce9547bd8fc87054fe2e348f20/version.txt",
-        "api": "https://github.com/Gethe/wow-ui-source/tree/e171ae99b8e582ce9547bd8fc87054fe2e348f20/Interface/AddOns/Blizzard_APIDocumentationGenerated",
-        "ui": "https://github.com/Gethe/wow-ui-source/tree/e171ae99b8e582ce9547bd8fc87054fe2e348f20/Interface"
+        "version": "https://github.com/Gethe/wow-ui-source/blob/b440d809126599ab29ce7a85cb4be18266d48883/version.txt",
+        "api": "https://github.com/Gethe/wow-ui-source/tree/b440d809126599ab29ce7a85cb4be18266d48883/Interface/AddOns/Blizzard_APIDocumentationGenerated",
+        "ui": "https://github.com/Gethe/wow-ui-source/tree/b440d809126599ab29ce7a85cb4be18266d48883/Interface"
       }
     }
   }
