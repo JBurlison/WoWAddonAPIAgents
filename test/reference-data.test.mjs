@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { extractReferenceRecords } from '../scripts/reference-data.mjs';
 import { validateReferences, serializeSymbolIndex, root } from '../scripts/generate-api-references.mjs';
@@ -209,9 +210,6 @@ test('query.mjs supports compact, diff, resolveTypes, Enum member lookup, filter
   const spellStatChanges = await queryReferences({ target: 'all', query: 'C_Spell.GetAuraStatChanges', diff: true, compact: true });
   assert.deepEqual(spellStatChanges.results[0].presentIn, ['retail', 'forever']);
   assert.deepEqual(spellStatChanges.results[0].missingIn, ['classic']);
-  const foreverOnlySpell = await queryReferences({ target: 'all', query: 'C_Spell.CancelAutoRepeatSpell', diff: true, compact: true });
-  assert.deepEqual(foreverOnlySpell.results[0].presentIn, ['forever']);
-  assert.deepEqual(foreverOnlySpell.results[0].missingIn, ['retail', 'classic']);
   const spellExistsDiff = await queryReferences({ target: 'all', query: 'C_Spell.DoesSpellExist', diff: true, compact: true });
   assert.deepEqual(spellExistsDiff.results[0].presentIn, ['retail', 'forever', 'classic']);
 
@@ -251,6 +249,55 @@ test('query.mjs supports compact, diff, resolveTypes, Enum member lookup, filter
   await assert.rejects(queryReferences({ target: 'retail', query: 'C_Spell', diff: true }), /--diff requires TARGET=all/);
   await assert.rejects(queryReferences({ target: 'all', query: 'C_Spell', diff: true, list: true }), /--diff cannot be combined with --list/);
   await assert.rejects(queryReferences({ target: 'all', query: 'C_Spell', onlyDiffs: true }), /--only-diffs requires --diff/);
+});
+
+test('diff reports target presence as declarations are added', async t => {
+  const skillsRoot = await fs.mkdtemp(path.join(os.tmpdir(), 'wow-diff-test-'));
+  t.after(() => fs.rm(skillsRoot, { recursive: true, force: true }));
+  const manifestPath = 'wow-api-index/references/generated/manifest.json';
+  const indexPath = 'wow-api-index/references/generated/symbols.json';
+  const catalogPath = 'wow-fixture/references/generated/catalog.json';
+  const symbol = 'C_Fixture.Example';
+  const metadata = { file: 'Fixture.lua', line: 1, system: 'fixture' };
+  const declaration = {
+    kind: 'function', symbol, group: 'C_Fixture', environment: 'All',
+    declaration: { Name: 'Example', Type: 'Function' }, targets: { forever: metadata },
+  };
+  const catalog = {
+    owner: 'wow-fixture', repository: 'example/source', sourceBasePath: 'API',
+    systems: { fixture: {} }, declarations: [declaration],
+  };
+  const index = { rows: [[symbol, 'function', 'wow-fixture', 'C_Fixture', 'f', '']] };
+  const manifest = {
+    targets: { retail: { commit: 'retail' }, forever: { commit: 'forever' }, classic: { commit: 'classic' } },
+    chunks: [{ owner: 'wow-fixture', path: catalogPath }],
+    symbolIndex: { path: indexPath },
+  };
+  async function writeFixture() {
+    for (const [file, value, entry] of [[indexPath, index, manifest.symbolIndex], [catalogPath, catalog, manifest.chunks[0]]]) {
+      const content = JSON.stringify(value);
+      entry.sha256 = createHash('sha256').update(content).digest('hex');
+      await fs.mkdir(path.dirname(path.join(skillsRoot, file)), { recursive: true });
+      await fs.writeFile(path.join(skillsRoot, file), content);
+    }
+    await fs.writeFile(path.join(skillsRoot, manifestPath), JSON.stringify(manifest));
+  }
+  async function diff() {
+    const result = await queryReferences({ skillsRoot, target: 'all', query: symbol, diff: true, compact: true });
+    assert.equal(result.results.length, 1);
+    return result.results[0];
+  }
+  await writeFixture();
+  let result = await diff();
+  assert.deepEqual(result.presentIn, ['forever']);
+  assert.deepEqual(result.missingIn, ['retail', 'classic']);
+
+  declaration.targets.retail = metadata;
+  index.rows[0][4] = 'rf';
+  await writeFixture();
+  result = await diff();
+  assert.deepEqual(result.presentIn, ['retail', 'forever']);
+  assert.deepEqual(result.missingIn, ['classic']);
 });
 
 test('validateReferences rejects a chunk catalog with extra undeclared targets', async () => {
