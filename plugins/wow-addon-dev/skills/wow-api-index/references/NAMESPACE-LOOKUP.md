@@ -23,7 +23,7 @@ Complete routing for every declared `C_` system in the pinned generated inventor
 | `C_AuctionHouse` | [wow-api-currency-economy](domains/wow-api-currency-economy/generated/README.md) | retail, forever, classic | client-system |
 | `C_AuraContainerUtil` | [wow-api-unit-player](../../wow-api-unit-player/SKILL.md) | retail, forever | client-system |
 | `C_AutoComplete` | [wow-api-social-chat](domains/wow-api-social-chat/generated/README.md) | retail, forever, classic | client-system |
-| `C_AutoLoot` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | forever | client-system |
+| `C_AutoLoot` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever | client-system |
 | `C_AzeriteEmpoweredItem` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever, classic | client-system |
 | `C_AzeriteEssence` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever, classic | client-system |
 | `C_AzeriteItem` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever, classic | client-system |
@@ -34,7 +34,7 @@ Complete routing for every declared `C_` system in the pinned generated inventor
 | `C_BattlePet` | [wow-api-collections](domains/wow-api-collections/generated/README.md) | retail, forever, classic | client-system |
 | `C_BehavioralMessaging` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever, classic | client-system |
 | `C_BlackMarketInfo` | [wow-api-currency-economy](domains/wow-api-currency-economy/generated/README.md) | retail, forever, classic | client-system |
-| `C_BlizzCon2026` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | forever | client-system |
+| `C_BlizzCon2026` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever | client-system |
 | `C_Browser` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever, classic | client-system |
 | `C_CVar` | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | retail, forever, classic | client-system |
 | `C_Calendar` | [wow-api-calendar-events](domains/wow-api-calendar-events/generated/README.md) | retail, forever, classic | client-system |
@@ -103,15 +103,16 @@ Complete routing for every declared `C_` system in the pinned generated inventor
 | `C_EventUtils` | [wow-api-events](../../wow-api-events/SKILL.md) | retail, forever, classic | client-system |
 | `C_ExpansionTrial` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever | client-system |
 | `C_ExternalEventURL` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever, classic | client-system |
-| `C_Flyout` | [wow-api-spells-abilities](../../wow-api-spells-abilities/SKILL.md) | forever | client-system |
+| `C_Flyout` | [wow-api-spells-abilities](../../wow-api-spells-abilities/SKILL.md) | retail, forever | client-system |
 | `C_FogOfWar` | [wow-api-map-navigation](domains/wow-api-map-navigation/generated/README.md) | retail, forever, classic | client-system |
 | `C_FrameManager` | [wow-api-widget](../../wow-api-widget/SKILL.md) | retail, forever | client-system |
 | `C_FriendList` | [wow-api-social-chat](domains/wow-api-social-chat/generated/README.md) | retail, forever, classic | client-system |
 | `C_GMTicketInfo` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever, classic | client-system |
+| `C_GameModeExpBar` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail | client-system |
 | `C_GamePad` | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | retail, forever, classic | client-system |
 | `C_GameRules` | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | retail, forever, classic | mixed-context |
-| `C_GamepadTargeting` | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | forever | client-system |
-| `C_GamepadUI` | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | forever | client-system |
+| `C_GamepadTargeting` | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | retail, forever | client-system |
+| `C_GamepadUI` | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | retail, forever | client-system |
 | `C_Garrison` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever | client-system |
 | `C_GenericWidgetDisplay` | [wow-api-widget](../../wow-api-widget/SKILL.md) | retail, forever, classic | client-system |
 | `C_Glue` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever, classic | front-end |
@@ -135,7 +136,7 @@ Complete routing for every declared `C_` system in the pinned generated inventor
 | `C_HousingNeighborhood` | [wow-api-housing](domains/wow-api-housing/generated/README.md) | retail, forever, classic | client-system |
 | `C_ImmersiveInteraction` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever, classic | client-system |
 | `C_IncomingSummon` | [wow-api-unit-player](../../wow-api-unit-player/SKILL.md) | retail, forever, classic | client-system |
-| `C_InputInterfaceStyle` | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | forever | client-system |
+| `C_InputInterfaceStyle` | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | retail, forever | client-system |
 | `C_InstanceEncounter` | [wow-api-encounters](domains/wow-api-encounters/generated/README.md) | retail, forever, classic | client-system |
 | `C_InstanceLeaver` | [wow-api-encounters](domains/wow-api-encounters/generated/README.md) | retail, forever | client-system |
 | `C_InterfaceFileManifest` | [wow-addon-structure](../../wow-addon-structure/SKILL.md) | retail, forever, classic | client-system |
@@ -151,7 +152,8 @@ Complete routing for every declared `C_` system in the pinned generated inventor
 | `C_KeyBindings` | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | retail, forever, classic | client-system |
 | `C_LFGInfo` | [wow-api-group-lfg](domains/wow-api-group-lfg/generated/README.md) | retail, forever, classic | client-system |
 | `C_LFGList` | [wow-api-group-lfg](domains/wow-api-group-lfg/generated/README.md) | retail, forever, classic | client-system |
-| `C_LFGListRoles` | [wow-api-group-lfg](domains/wow-api-group-lfg/generated/README.md) | forever, classic | client-system |
+| `C_LFGListRoles` | [wow-api-group-lfg](domains/wow-api-group-lfg/generated/README.md) | retail, forever, classic | client-system |
+| `C_LegacySystem` | [wow-api-talents](../../wow-api-talents/SKILL.md) | retail | client-system |
 | `C_LegendaryCrafting` | [wow-api-professions](domains/wow-api-professions/generated/README.md) | retail, forever | client-system |
 | `C_LevelLink` | [wow-api-unit-player](../../wow-api-unit-player/SKILL.md) | retail, forever | client-system |
 | `C_LevelSquish` | [wow-api-unit-player](../../wow-api-unit-player/SKILL.md) | retail, forever | client-system |
@@ -161,7 +163,7 @@ Complete routing for every declared `C_` system in the pinned generated inventor
 | `C_LobbyMatchmakerInfo` | [wow-api-group-lfg](domains/wow-api-group-lfg/generated/README.md) | retail, forever, classic | client-system |
 | `C_Log` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever, classic | client-system |
 | `C_Loot` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever, classic | client-system |
-| `C_LootFrame` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | forever | client-system |
+| `C_LootFrame` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever | client-system |
 | `C_LootHistory` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever | client-system |
 | `C_LootJournal` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever | client-system |
 | `C_LoreText` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever | client-system |
@@ -172,6 +174,7 @@ Complete routing for every declared `C_` system in the pinned generated inventor
 | `C_MajorFactions` | [wow-api-reputation](domains/wow-api-reputation/generated/README.md) | retail, forever | client-system |
 | `C_Map` | [wow-api-map-navigation](domains/wow-api-map-navigation/generated/README.md) | retail, forever, classic | client-system |
 | `C_MapExplorationInfo` | [wow-api-map-navigation](domains/wow-api-map-navigation/generated/README.md) | retail, forever, classic | client-system |
+| `C_MawBuffs` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail | client-system |
 | `C_MerchantFrame` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever, classic | client-system |
 | `C_Minimap` | [wow-api-map-navigation](domains/wow-api-map-navigation/generated/README.md) | retail, forever, classic | client-system |
 | `C_ModelInfo` | [wow-api-widget](../../wow-api-widget/SKILL.md) | retail, forever, classic | client-system |
@@ -180,7 +183,7 @@ Complete routing for every declared `C_` system in the pinned generated inventor
 | `C_MythicPlus` | [wow-api-encounters](domains/wow-api-encounters/generated/README.md) | retail, forever, classic | client-system |
 | `C_NamePlate` | [wow-api-map-navigation](domains/wow-api-map-navigation/generated/README.md) | retail, forever, classic | client-system |
 | `C_NamePlateManager` | [wow-api-map-navigation](domains/wow-api-map-navigation/generated/README.md) | retail, forever, classic | client-system |
-| `C_NameUtil` | [wow-lua-api](../../wow-lua-api/SKILL.md) | forever | client-system |
+| `C_NameUtil` | [wow-lua-api](../../wow-lua-api/SKILL.md) | retail, forever | client-system |
 | `C_Navigation` | [wow-api-map-navigation](domains/wow-api-map-navigation/generated/README.md) | retail, forever | client-system |
 | `C_NeighborhoodInitiative` | [wow-api-housing](domains/wow-api-housing/generated/README.md) | retail, forever, classic | client-system |
 | `C_NewItems` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever, classic | client-system |
@@ -223,6 +226,7 @@ Complete routing for every declared `C_` system in the pinned generated inventor
 | `C_Roleset` | [wow-api-talents](../../wow-api-talents/SKILL.md) | retail, forever | client-system |
 | `C_ScenarioInfo` | [wow-api-encounters](domains/wow-api-encounters/generated/README.md) | retail, forever, classic | client-system |
 | `C_ScrappingMachineUI` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever | client-system |
+| `C_ScribeUI` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail | client-system |
 | `C_ScriptWarnings` | [wow-api-lua-environment](../../wow-api-lua-environment/SKILL.md) | retail, forever, classic | client-system |
 | `C_ScriptedAnimations` | [wow-api-widget](../../wow-api-widget/SKILL.md) | retail, forever, classic | client-system |
 | `C_SeasonInfo` | [wow-api-encounters](domains/wow-api-encounters/generated/README.md) | retail, forever | client-system |
@@ -285,6 +289,8 @@ Complete routing for every declared `C_` system in the pinned generated inventor
 | `C_WarbandScene` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever | client-system |
 | `C_Weather` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever | client-system |
 | `C_WeeklyRewards` | [wow-api-weekly-rewards](domains/wow-api-weekly-rewards/generated/README.md) | retail, forever | client-system |
+| `C_WoWHackAppearance` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail | client-system |
+| `C_WoWHackCharacterStats` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail | client-system |
 | `C_WorldLootObject` | [wow-api-items-inventory](domains/wow-api-items-inventory/generated/README.md) | retail, forever, classic | client-system |
 | `C_WorldSafeLocsUIInternal` | [wow-api-misc-systems](domains/wow-api-misc-systems/generated/README.md) | retail, forever | internal-or-restricted |
 | `C_WorldStateInfo` | [wow-api-map-navigation](domains/wow-api-map-navigation/generated/README.md) | retail, forever, classic | client-system |

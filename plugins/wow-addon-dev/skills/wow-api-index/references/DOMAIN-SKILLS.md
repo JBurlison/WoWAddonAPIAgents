@@ -8,21 +8,21 @@ Every domain below exists. Generated-schema completeness is measured against pin
 |---|---|---|
 | [wow-addon-development](../../wow-addon-development/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
 | [wow-addon-structure](../../wow-addon-structure/SKILL.md) | 53 / 53 / 53 | [source schemas](../../wow-addon-structure/references/generated/README.md) |
-| [wow-api-combat](../../wow-api-combat/SKILL.md) | 317 / 322 / 306 | [source schemas](../../wow-api-combat/references/generated/README.md) |
+| [wow-api-combat](../../wow-api-combat/SKILL.md) | 318 / 322 / 306 | [source schemas](../../wow-api-combat/references/generated/README.md) |
 | [wow-api-events](../../wow-api-events/SKILL.md) | 2 / 2 / 2 | [source schemas](../../wow-api-events/references/generated/README.md) |
 | [wow-api-framexml](../../wow-api-framexml/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
 | [wow-api-index](../../wow-api-index/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
-| [wow-api-lua-environment](../../wow-api-lua-environment/SKILL.md) | 84 / 90 / 42 | [source schemas](../../wow-api-lua-environment/references/generated/README.md) |
-| [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | 338 / 384 / 279 | [source schemas](../../wow-api-settings-system/references/generated/README.md) |
-| [wow-api-spells-abilities](../../wow-api-spells-abilities/SKILL.md) | 342 / 364 / 269 | [source schemas](../../wow-api-spells-abilities/references/generated/README.md) |
-| [wow-api-talents](../../wow-api-talents/SKILL.md) | 261 / 278 / 140 | [source schemas](../../wow-api-talents/references/generated/README.md) |
-| [wow-api-unit-player](../../wow-api-unit-player/SKILL.md) | 878 / 914 / 649 | [source schemas](../../wow-api-unit-player/references/generated/README.md) |
-| [wow-api-widget](../../wow-api-widget/SKILL.md) | 1627 / 1645 / 1528 | [source schemas](../../wow-api-widget/references/generated/README.md) |
+| [wow-api-lua-environment](../../wow-api-lua-environment/SKILL.md) | 92 / 91 / 42 | [source schemas](../../wow-api-lua-environment/references/generated/README.md) |
+| [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | 394 / 384 / 279 | [source schemas](../../wow-api-settings-system/references/generated/README.md) |
+| [wow-api-spells-abilities](../../wow-api-spells-abilities/SKILL.md) | 376 / 364 / 269 | [source schemas](../../wow-api-spells-abilities/references/generated/README.md) |
+| [wow-api-talents](../../wow-api-talents/SKILL.md) | 286 / 278 / 140 | [source schemas](../../wow-api-talents/references/generated/README.md) |
+| [wow-api-unit-player](../../wow-api-unit-player/SKILL.md) | 915 / 914 / 649 | [source schemas](../../wow-api-unit-player/references/generated/README.md) |
+| [wow-api-widget](../../wow-api-widget/SKILL.md) | 1649 / 1645 / 1528 | [source schemas](../../wow-api-widget/references/generated/README.md) |
 | [wow-api-xml-schema](../../wow-api-xml-schema/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
 | [wow-client-targets](../../wow-client-targets/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
 | [wow-controller-support](../../wow-controller-support/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
 | [wow-curseforge-packaging](../../wow-curseforge-packaging/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
-| [wow-lua-api](../../wow-lua-api/SKILL.md) | 205 / 207 / 116 | [source schemas](../../wow-lua-api/references/generated/README.md) |
+| [wow-lua-api](../../wow-lua-api/SKILL.md) | 207 / 207 / 116 | [source schemas](../../wow-lua-api/references/generated/README.md) |
 | [wow-macro-commands](../../wow-macro-commands/SKILL.md) | 9 / 9 / 9 | [source schemas](../../wow-macro-commands/references/generated/README.md) |
 | [wow-native-ui](../../wow-native-ui/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
 | [wow-ui-overhaul](../../wow-ui-overhaul/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
@@ -36,22 +36,22 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 |---|---|---|
 | `wow-api-achievements` | 20 / 20 / 20 | [source schemas](domains/wow-api-achievements/generated/README.md) |
 | `wow-api-calendar-events` | 150 / 150 / 139 | [source schemas](domains/wow-api-calendar-events/generated/README.md) |
-| `wow-api-collections` | 205 / 220 / 167 | [source schemas](domains/wow-api-collections/generated/README.md) |
-| `wow-api-currency-economy` | 457 / 462 / 346 | [source schemas](domains/wow-api-currency-economy/generated/README.md) |
-| `wow-api-encounters` | 348 / 350 / 274 | [source schemas](domains/wow-api-encounters/generated/README.md) |
+| `wow-api-collections` | 220 / 220 / 167 | [source schemas](domains/wow-api-collections/generated/README.md) |
+| `wow-api-currency-economy` | 482 / 462 / 346 | [source schemas](domains/wow-api-currency-economy/generated/README.md) |
+| `wow-api-encounters` | 356 / 350 / 274 | [source schemas](domains/wow-api-encounters/generated/README.md) |
 | `wow-api-escape-sequences` | 0 / 0 / 0 | [historical baseline](domains/wow-api-escape-sequences/RETAIL-BASELINE.md) |
-| `wow-api-group-lfg` | 284 / 296 / 209 | [source schemas](domains/wow-api-group-lfg/generated/README.md) |
-| `wow-api-guild` | 82 / 87 / 80 | [source schemas](domains/wow-api-guild/generated/README.md) |
+| `wow-api-group-lfg` | 298 / 296 / 209 | [source schemas](domains/wow-api-group-lfg/generated/README.md) |
+| `wow-api-guild` | 87 / 87 / 80 | [source schemas](domains/wow-api-guild/generated/README.md) |
 | `wow-api-housing` | 692 / 692 / 617 | [source schemas](domains/wow-api-housing/generated/README.md) |
-| `wow-api-items-inventory` | 644 / 660 / 440 | [source schemas](domains/wow-api-items-inventory/generated/README.md) |
-| `wow-api-map-navigation` | 258 / 260 / 147 | [source schemas](domains/wow-api-map-navigation/generated/README.md) |
-| `wow-api-misc-systems` | 642 / 657 / 271 | [source schemas](domains/wow-api-misc-systems/generated/README.md) |
-| `wow-api-professions` | 314 / 329 / 53 | [source schemas](domains/wow-api-professions/generated/README.md) |
-| `wow-api-pvp` | 199 / 200 / 108 | [source schemas](domains/wow-api-pvp/generated/README.md) |
-| `wow-api-quests` | 319 / 325 / 152 | [source schemas](domains/wow-api-quests/generated/README.md) |
-| `wow-api-reputation` | 81 / 84 / 15 | [source schemas](domains/wow-api-reputation/generated/README.md) |
-| `wow-api-social-chat` | 808 / 835 / 669 | [source schemas](domains/wow-api-social-chat/generated/README.md) |
-| `wow-api-transmog` | 333 / 336 / 335 | [source schemas](domains/wow-api-transmog/generated/README.md) |
+| `wow-api-items-inventory` | 660 / 660 / 440 | [source schemas](domains/wow-api-items-inventory/generated/README.md) |
+| `wow-api-map-navigation` | 260 / 260 / 147 | [source schemas](domains/wow-api-map-navigation/generated/README.md) |
+| `wow-api-misc-systems` | 677 / 657 / 271 | [source schemas](domains/wow-api-misc-systems/generated/README.md) |
+| `wow-api-professions` | 329 / 329 / 53 | [source schemas](domains/wow-api-professions/generated/README.md) |
+| `wow-api-pvp` | 201 / 200 / 108 | [source schemas](domains/wow-api-pvp/generated/README.md) |
+| `wow-api-quests` | 324 / 325 / 152 | [source schemas](domains/wow-api-quests/generated/README.md) |
+| `wow-api-reputation` | 84 / 84 / 15 | [source schemas](domains/wow-api-reputation/generated/README.md) |
+| `wow-api-social-chat` | 836 / 835 / 669 | [source schemas](domains/wow-api-social-chat/generated/README.md) |
+| `wow-api-transmog` | 336 / 336 / 335 | [source schemas](domains/wow-api-transmog/generated/README.md) |
 | `wow-api-weekly-rewards` | 29 / 29 / 0 | [source schemas](domains/wow-api-weekly-rewards/generated/README.md) |
 
 ## Complete system ownership
@@ -77,7 +77,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `C_AuctionHouse` | wow-api-currency-economy | client-system | retail, forever, classic |
 | `C_AuraContainerUtil` | wow-api-unit-player | client-system | retail, forever |
 | `C_AutoComplete` | wow-api-social-chat | client-system | retail, forever, classic |
-| `C_AutoLoot` | wow-api-items-inventory | client-system | forever |
+| `C_AutoLoot` | wow-api-items-inventory | client-system | retail, forever |
 | `C_AzeriteEmpoweredItem` | wow-api-items-inventory | client-system | retail, forever, classic |
 | `C_AzeriteEssence` | wow-api-items-inventory | client-system | retail, forever, classic |
 | `C_AzeriteItem` | wow-api-items-inventory | client-system | retail, forever, classic |
@@ -88,7 +88,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `C_BattlePet` | wow-api-collections | client-system | retail, forever, classic |
 | `C_BehavioralMessaging` | wow-api-misc-systems | client-system | retail, forever, classic |
 | `C_BlackMarketInfo` | wow-api-currency-economy | client-system | retail, forever, classic |
-| `C_BlizzCon2026` | wow-api-misc-systems | client-system | forever |
+| `C_BlizzCon2026` | wow-api-misc-systems | client-system | retail, forever |
 | `C_Browser` | wow-api-misc-systems | client-system | retail, forever, classic |
 | `C_CVar` | wow-api-settings-system | client-system | retail, forever, classic |
 | `C_Calendar` | wow-api-calendar-events | client-system | retail, forever, classic |
@@ -157,15 +157,16 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `C_EventUtils` | wow-api-events | client-system | retail, forever, classic |
 | `C_ExpansionTrial` | wow-api-misc-systems | client-system | retail, forever |
 | `C_ExternalEventURL` | wow-api-misc-systems | client-system | retail, forever, classic |
-| `C_Flyout` | wow-api-spells-abilities | client-system | forever |
+| `C_Flyout` | wow-api-spells-abilities | client-system | retail, forever |
 | `C_FogOfWar` | wow-api-map-navigation | client-system | retail, forever, classic |
 | `C_FrameManager` | wow-api-widget | client-system | retail, forever |
 | `C_FriendList` | wow-api-social-chat | client-system | retail, forever, classic |
 | `C_GMTicketInfo` | wow-api-misc-systems | client-system | retail, forever, classic |
+| `C_GameModeExpBar` | wow-api-misc-systems | client-system | retail |
 | `C_GamePad` | wow-api-settings-system | client-system | retail, forever, classic |
 | `C_GameRules` | wow-api-settings-system | mixed-context | retail, forever, classic |
-| `C_GamepadTargeting` | wow-api-settings-system | client-system | forever |
-| `C_GamepadUI` | wow-api-settings-system | client-system | forever |
+| `C_GamepadTargeting` | wow-api-settings-system | client-system | retail, forever |
+| `C_GamepadUI` | wow-api-settings-system | client-system | retail, forever |
 | `C_Garrison` | wow-api-misc-systems | client-system | retail, forever |
 | `C_GenericWidgetDisplay` | wow-api-widget | client-system | retail, forever, classic |
 | `C_Glue` | wow-api-misc-systems | front-end | retail, forever, classic |
@@ -189,7 +190,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `C_HousingNeighborhood` | wow-api-housing | client-system | retail, forever, classic |
 | `C_ImmersiveInteraction` | wow-api-misc-systems | client-system | retail, forever, classic |
 | `C_IncomingSummon` | wow-api-unit-player | client-system | retail, forever, classic |
-| `C_InputInterfaceStyle` | wow-api-settings-system | client-system | forever |
+| `C_InputInterfaceStyle` | wow-api-settings-system | client-system | retail, forever |
 | `C_InstanceEncounter` | wow-api-encounters | client-system | retail, forever, classic |
 | `C_InstanceLeaver` | wow-api-encounters | client-system | retail, forever |
 | `C_InterfaceFileManifest` | wow-addon-structure | client-system | retail, forever, classic |
@@ -205,7 +206,8 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `C_KeyBindings` | wow-api-settings-system | client-system | retail, forever, classic |
 | `C_LFGInfo` | wow-api-group-lfg | client-system | retail, forever, classic |
 | `C_LFGList` | wow-api-group-lfg | client-system | retail, forever, classic |
-| `C_LFGListRoles` | wow-api-group-lfg | client-system | forever, classic |
+| `C_LFGListRoles` | wow-api-group-lfg | client-system | retail, forever, classic |
+| `C_LegacySystem` | wow-api-talents | client-system | retail |
 | `C_LegendaryCrafting` | wow-api-professions | client-system | retail, forever |
 | `C_LevelLink` | wow-api-unit-player | client-system | retail, forever |
 | `C_LevelSquish` | wow-api-unit-player | client-system | retail, forever |
@@ -215,7 +217,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `C_LobbyMatchmakerInfo` | wow-api-group-lfg | client-system | retail, forever, classic |
 | `C_Log` | wow-api-misc-systems | client-system | retail, forever, classic |
 | `C_Loot` | wow-api-items-inventory | client-system | retail, forever, classic |
-| `C_LootFrame` | wow-api-items-inventory | client-system | forever |
+| `C_LootFrame` | wow-api-items-inventory | client-system | retail, forever |
 | `C_LootHistory` | wow-api-items-inventory | client-system | retail, forever |
 | `C_LootJournal` | wow-api-items-inventory | client-system | retail, forever |
 | `C_LoreText` | wow-api-misc-systems | client-system | retail, forever |
@@ -226,6 +228,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `C_MajorFactions` | wow-api-reputation | client-system | retail, forever |
 | `C_Map` | wow-api-map-navigation | client-system | retail, forever, classic |
 | `C_MapExplorationInfo` | wow-api-map-navigation | client-system | retail, forever, classic |
+| `C_MawBuffs` | wow-api-misc-systems | client-system | retail |
 | `C_MerchantFrame` | wow-api-items-inventory | client-system | retail, forever, classic |
 | `C_Minimap` | wow-api-map-navigation | client-system | retail, forever, classic |
 | `C_ModelInfo` | wow-api-widget | client-system | retail, forever, classic |
@@ -234,7 +237,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `C_MythicPlus` | wow-api-encounters | client-system | retail, forever, classic |
 | `C_NamePlate` | wow-api-map-navigation | client-system | retail, forever, classic |
 | `C_NamePlateManager` | wow-api-map-navigation | client-system | retail, forever, classic |
-| `C_NameUtil` | wow-lua-api | client-system | forever |
+| `C_NameUtil` | wow-lua-api | client-system | retail, forever |
 | `C_Navigation` | wow-api-map-navigation | client-system | retail, forever |
 | `C_NeighborhoodInitiative` | wow-api-housing | client-system | retail, forever, classic |
 | `C_NewItems` | wow-api-items-inventory | client-system | retail, forever, classic |
@@ -277,6 +280,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `C_Roleset` | wow-api-talents | client-system | retail, forever |
 | `C_ScenarioInfo` | wow-api-encounters | client-system | retail, forever, classic |
 | `C_ScrappingMachineUI` | wow-api-items-inventory | client-system | retail, forever |
+| `C_ScribeUI` | wow-api-misc-systems | client-system | retail |
 | `C_ScriptWarnings` | wow-api-lua-environment | client-system | retail, forever, classic |
 | `C_ScriptedAnimations` | wow-api-widget | client-system | retail, forever, classic |
 | `C_SeasonInfo` | wow-api-encounters | client-system | retail, forever |
@@ -339,6 +343,8 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `C_WarbandScene` | wow-api-misc-systems | client-system | retail, forever |
 | `C_Weather` | wow-api-misc-systems | client-system | retail, forever |
 | `C_WeeklyRewards` | wow-api-weekly-rewards | client-system | retail, forever |
+| `C_WoWHackAppearance` | wow-api-misc-systems | client-system | retail |
+| `C_WoWHackCharacterStats` | wow-api-misc-systems | client-system | retail |
 | `C_WorldLootObject` | wow-api-items-inventory | client-system | retail, forever, classic |
 | `C_WorldSafeLocsUIInternal` | wow-api-misc-systems | internal-or-restricted | retail, forever |
 | `C_WorldStateInfo` | wow-api-map-navigation | client-system | retail, forever, classic |
@@ -350,7 +356,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:AccountConstants` | wow-api-settings-system | client-system | retail, forever, classic |
 | `Data:Action` | wow-api-spells-abilities | client-system | retail, forever, classic |
 | `Data:ActionBarShared` | wow-api-spells-abilities | client-system | retail, forever, classic |
-| `Data:AddOnConstants` | wow-addon-structure | client-system | forever |
+| `Data:AddOnConstants` | wow-addon-structure | client-system | retail, forever |
 | `Data:AddOnProfilerConstants` | wow-addon-structure | client-system | retail, forever, classic |
 | `Data:AppearanceSource` | wow-api-transmog | client-system | retail, forever, classic |
 | `Data:ArrowCalloutConstants` | wow-api-widget | client-system | retail, forever, classic |
@@ -403,16 +409,15 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:CursorConst` | wow-api-misc-systems | client-system | retail, forever, classic |
 | `Data:DamageConstants` | wow-api-combat | client-system | retail, forever, classic |
 | `Data:DamageMeterConstants` | wow-api-combat | client-system | retail, forever, classic |
-| `Data:DeathRecapConstants` | wow-api-unit-player | client-system | forever |
+| `Data:DeathRecapConstants` | wow-api-unit-player | client-system | retail, forever |
 | `Data:DelvesConstants` | wow-api-encounters | client-system | retail, forever, classic |
 | `Data:DiscordConstants` | wow-api-social-chat | client-system | retail, forever |
-| `Data:DistrictConstants` | wow-api-misc-systems | client-system | forever |
+| `Data:DistrictConstants` | wow-api-misc-systems | client-system | retail, forever |
 | `Data:DungeonEncounterConstants` | wow-api-encounters | client-system | retail, forever, classic |
 | `Data:DurationTextBindingShared` | wow-api-widget | client-system | retail, forever, classic |
 | `Data:DyeColorInfoShared` | wow-api-transmog | client-system | retail, forever, classic |
 | `Data:EditModeManagerConstants` | wow-api-widget | client-system | retail, forever, classic |
 | `Data:EditModeManagerConstants_Classic` | wow-api-widget | client-system | classic |
-| `Data:EditModeManagerConstants_Mainline` | wow-api-widget | client-system | retail |
 | `Data:EncodingUtilConstants` | wow-lua-api | client-system | retail, forever, classic |
 | `Data:EncounterEventsShared` | wow-api-encounters | client-system | retail, forever, classic |
 | `Data:EncounterJournalConstants` | wow-api-encounters | client-system | retail, forever, classic |
@@ -442,6 +447,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:HousingUIShared` | wow-api-housing | client-system | retail, forever, classic |
 | `Data:ImageSharingConstants` | wow-api-misc-systems | client-system | retail, forever, classic |
 | `Data:InputConstants` | wow-api-settings-system | client-system | retail, forever, classic |
+| `Data:InstanceRunSaveMgrConstants` | wow-api-encounters | client-system | retail |
 | `Data:IntlSharedTypes` | wow-lua-api | client-system | retail, forever |
 | `Data:ItemConstants` | wow-api-items-inventory | client-system | retail, forever, classic |
 | `Data:ItemConstants_Classic` | wow-api-items-inventory | client-system | classic |
@@ -450,14 +456,14 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:ItemQualities` | wow-api-items-inventory | client-system | retail, forever, classic |
 | `Data:ItemShared` | wow-api-items-inventory | client-system | retail, forever, classic |
 | `Data:LFGConstants` | wow-api-group-lfg | client-system | retail, forever, classic |
-| `Data:LegacyConstants` | wow-api-talents | client-system | forever |
+| `Data:LegacyConstants` | wow-api-talents | client-system | retail, forever |
 | `Data:LegendaryCraftingTypes` | wow-api-professions | client-system | retail, forever |
 | `Data:LevelConstants` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:LocalizationShared` | wow-lua-api | client-system | retail, forever, classic |
 | `Data:LogConstants` | wow-api-misc-systems | client-system | retail, forever, classic |
 | `Data:LogicConstants` | wow-lua-api | client-system | retail, forever, classic |
 | `Data:LootConstants` | wow-api-items-inventory | client-system | retail, forever, classic |
-| `Data:LootConstants_Mainline` | wow-api-items-inventory | client-system | forever |
+| `Data:LootConstants_Mainline` | wow-api-items-inventory | client-system | retail, forever |
 | `Data:LossOfControlConstants` | wow-api-combat | client-system | retail, forever |
 | `Data:LuaCurveObjectConstants` | wow-api-widget | client-system | retail, forever, classic |
 | `Data:LuaDurationObjectShared` | wow-api-widget | client-system | retail, forever, classic |
@@ -471,7 +477,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:MoneyConstants` | wow-api-currency-economy | client-system | retail, forever, classic |
 | `Data:MountConstants` | wow-api-collections | client-system | retail, forever, classic |
 | `Data:MythicPlusInfoShared` | wow-api-encounters | client-system | retail, forever, classic |
-| `Data:NameGenConstants` | wow-api-misc-systems | client-system | forever |
+| `Data:NameGenConstants` | wow-api-misc-systems | client-system | retail, forever |
 | `Data:NamePlateConstants` | wow-api-map-navigation | client-system | retail, forever, classic |
 | `Data:NeighborhoodInitiativesConstants` | wow-api-housing | client-system | retail, forever, classic |
 | `Data:NumericRuleFormatterShared` | wow-lua-api | client-system | retail, forever, classic |
@@ -481,7 +487,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:PerksVendorConstants` | wow-api-currency-economy | client-system | retail, forever, classic |
 | `Data:PetBattleConstants` | wow-api-collections | client-system | retail, forever, classic |
 | `Data:PetConstants` | wow-api-collections | client-system | retail, forever, classic |
-| `Data:PetConstants_Shared` | wow-api-collections | client-system | forever |
+| `Data:PetConstants_Shared` | wow-api-collections | client-system | retail, forever |
 | `Data:PetScalingConstants` | wow-api-collections | client-system | retail, forever, classic |
 | `Data:PingConstants` | wow-api-social-chat | client-system | retail, forever, classic |
 | `Data:PingManagerShared` | wow-api-social-chat | client-system | retail, forever |
@@ -505,7 +511,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:QuestRewards` | wow-api-quests | client-system | retail, forever, classic |
 | `Data:QuestSessionConstants` | wow-api-quests | client-system | retail, forever, classic |
 | `Data:QueueSpecific` | wow-api-group-lfg | client-system | retail, forever, classic |
-| `Data:RaidMarkerConstants` | wow-api-group-lfg | client-system | forever |
+| `Data:RaidMarkerConstants` | wow-api-group-lfg | client-system | retail, forever |
 | `Data:RecentAlliesConstants` | wow-api-social-chat | client-system | retail, forever, classic |
 | `Data:RecruitAFriendShared` | wow-api-social-chat | client-system | retail, forever, classic |
 | `Data:RenownConstants` | wow-api-reputation | client-system | retail, forever, classic |
@@ -528,7 +534,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:SocialConstants` | wow-api-social-chat | client-system | retail, forever, classic |
 | `Data:SoftTargetConstants` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:SoulbindsConstants` | wow-api-talents | client-system | retail, forever |
-| `Data:SpecializationConstants` | wow-api-talents | client-system | forever |
+| `Data:SpecializationConstants` | wow-api-talents | client-system | retail, forever |
 | `Data:SpellBookConstants` | wow-api-spells-abilities | client-system | retail, forever, classic |
 | `Data:SpellConstants` | wow-api-spells-abilities | client-system | retail, forever, classic |
 | `Data:SpellDiminishConstants` | wow-api-spells-abilities | client-system | retail, forever, classic |
@@ -537,6 +543,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:SplashScreenConstants` | wow-api-misc-systems | client-system | retail, forever, classic |
 | `Data:SummonConstants` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:SuperTrackManagerShared` | wow-api-map-navigation | client-system | retail, forever |
+| `Data:SwingTimer` | wow-api-combat | client-system | retail |
 | `Data:TalentAndGlyphConstants` | wow-api-talents | client-system | retail, forever, classic |
 | `Data:TalentConstants` | wow-api-talents | client-system | retail, forever, classic |
 | `Data:TextureShared` | wow-api-widget | client-system | retail, forever, classic |
@@ -547,7 +554,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:TooltipConstants` | wow-api-misc-systems | client-system | retail, forever, classic |
 | `Data:TooltipInfoShared` | wow-api-misc-systems | client-system | retail, forever, classic |
 | `Data:TradeSkillUITypes` | wow-api-professions | client-system | retail, forever, classic |
-| `Data:TrainerConstants` | wow-api-professions | client-system | forever |
+| `Data:TrainerConstants` | wow-api-professions | client-system | retail, forever |
 | `Data:TraitConstants` | wow-api-talents | client-system | retail, forever, classic |
 | `Data:TransformManipulatorConstants` | wow-api-widget | client-system | retail, forever, classic |
 | `Data:TransmogConstants` | wow-api-transmog | client-system | retail, forever, classic |
@@ -572,6 +579,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:UnitAuraShared` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:UnitConstants` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:UnitHealPredictionCalculatorShared` | wow-api-unit-player | client-system | retail, forever, classic |
+| `Data:UnitPredicates` | wow-api-lua-environment | client-system | retail, forever |
 | `Data:UnitSexConstants` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:UnitShared` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:ValidateNameConstants` | wow-lua-api | client-system | retail, forever, classic |
