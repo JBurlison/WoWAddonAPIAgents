@@ -4,8 +4,8 @@ These are complete extracted source schemas for this domain at the commits pinne
 
 | Target | Declarations | Source schemas |
 |---|---:|---|
-| retail | 84 | [catalog.json](catalog.json) |
-| forever | 90 | [catalog.json](catalog.json) |
+| retail | 92 | [catalog.json](catalog.json) |
+| forever | 91 | [catalog.json](catalog.json) |
 | classic | 42 | [catalog.json](catalog.json) |
 
 Use the [package-local query tool](../../../wow-api-index/scripts/query.mjs) (for example `node ../../../wow-api-index/scripts/query.mjs forever --domain wow-api-lua-environment --list`) to retrieve a named function, event, structure, enum, callback type or predicate without reading the entire file. The [catalogue guide](../../../wow-api-index/references/CURRENT-REFERENCES.md) describes querying, schema representation and evidence status.

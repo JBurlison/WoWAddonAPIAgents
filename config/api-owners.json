@@ -1418,10 +1418,6 @@
       "owner": "wow-api-widget",
       "classification": "client-system"
     },
-    "Data:EditModeManagerConstants_Mainline": {
-      "owner": "wow-api-widget",
-      "classification": "client-system"
-    },
     "Data:EncodingUtilConstants": {
       "owner": "wow-lua-api",
       "classification": "client-system"
@@ -2613,6 +2609,42 @@
     "table": {
       "owner": "wow-lua-api",
       "classification": "client-system"
+    },
+    "C_GameModeExpBar": {
+      "owner": "wow-api-misc-systems",
+      "classification": "client-system"
+    },
+    "C_LegacySystem": {
+      "owner": "wow-api-talents",
+      "classification": "client-system"
+    },
+    "C_MawBuffs": {
+      "owner": "wow-api-misc-systems",
+      "classification": "client-system"
+    },
+    "C_ScribeUI": {
+      "owner": "wow-api-misc-systems",
+      "classification": "client-system"
+    },
+    "C_WoWHackAppearance": {
+      "owner": "wow-api-misc-systems",
+      "classification": "client-system"
+    },
+    "C_WoWHackCharacterStats": {
+      "owner": "wow-api-misc-systems",
+      "classification": "client-system"
+    },
+    "Data:UnitPredicates": {
+      "owner": "wow-api-lua-environment",
+      "classification": "client-system"
+    },
+    "Data:InstanceRunSaveMgrConstants": {
+      "owner": "wow-api-encounters",
+      "classification": "client-system"
+    },
+    "Data:SwingTimer": {
+      "owner": "wow-api-combat",
+      "classification": "client-system"
     }
   },
   "files": {
@@ -3253,10 +3285,6 @@
       "classification": "client-system"
     },
     "EditModeManagerConstants_ClassicDocumentation.lua": {
-      "owner": "wow-api-widget",
-      "classification": "client-system"
-    },
-    "EditModeManagerConstants_MainlineDocumentation.lua": {
       "owner": "wow-api-widget",
       "classification": "client-system"
     },
@@ -5230,6 +5258,38 @@
     },
     "ZoneScriptDocumentation.lua": {
       "owner": "wow-api-map-navigation",
+      "classification": "client-system"
+    },
+    "GameModeExpBarUIDocumentation.lua": {
+      "owner": "wow-api-misc-systems",
+      "classification": "client-system"
+    },
+    "InstanceRunSaveMgrConstantsDocumentation.lua": {
+      "owner": "wow-api-encounters",
+      "classification": "client-system"
+    },
+    "LegacySystemDocumentation.lua": {
+      "owner": "wow-api-talents",
+      "classification": "client-system"
+    },
+    "MawBuffsDocumentation.lua": {
+      "owner": "wow-api-misc-systems",
+      "classification": "client-system"
+    },
+    "ScribeUIDocumentation.lua": {
+      "owner": "wow-api-misc-systems",
+      "classification": "client-system"
+    },
+    "UnitPredicatesDocumentation.lua": {
+      "owner": "wow-api-lua-environment",
+      "classification": "client-system"
+    },
+    "WoWHackAppearanceDocumentation.lua": {
+      "owner": "wow-api-misc-systems",
+      "classification": "client-system"
+    },
+    "WoWHackCharacterStatsDocumentation.lua": {
+      "owner": "wow-api-misc-systems",
       "classification": "client-system"
     }
   }

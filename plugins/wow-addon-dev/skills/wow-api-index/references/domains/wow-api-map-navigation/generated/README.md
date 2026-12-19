@@ -4,7 +4,7 @@ These are complete extracted source schemas for this domain at the commits pinne
 
 | Target | Declarations | Source schemas |
 |---|---:|---|
-| retail | 258 | [catalog.json](catalog.json) |
+| retail | 260 | [catalog.json](catalog.json) |
 | forever | 260 | [catalog.json](catalog.json) |
 | classic | 147 | [catalog.json](catalog.json) |
 
