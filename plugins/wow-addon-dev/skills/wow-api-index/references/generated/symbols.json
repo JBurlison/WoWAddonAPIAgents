@@ -3392,6 +3392,7 @@
 ["C_BattleNet.IsBattleNetFriendsListSupported","function","wow-api-social-chat","C_BattleNet","rf",""],
 ["C_BattleNet.IsFriendTagSupportedForCurrentGameType","function","wow-api-social-chat","C_BattleNet","rf","S"],
 ["C_BattleNet.IsGameAccountOnSameRealm","function","wow-api-social-chat","C_BattleNet","rf","S"],
+["C_BattleNet.IsSelf","function","wow-api-social-chat","C_BattleNet","r","S"],
 ["C_BattleNet.SearchFriends","function","wow-api-social-chat","C_BattleNet","rf","SP"],
 ["C_BattleNet.SendGameData","function","wow-api-social-chat","C_BattleNet","rfc","S"],
 ["C_BattleNet.SendTitleFriendInviteByName","function","wow-api-social-chat","C_BattleNet","rf","SP"],
