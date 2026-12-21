@@ -707,7 +707,7 @@
 "BarberShopDocumentation.lua":{"blob":"1cd93f227734254699a4b0fc84c058be18d0a17f","records":36,"owner":"wow-api-transmog"},
 "BarberShopInternalDocumentation.lua":{"blob":"9d7836932aa7920de4fd9d48139997079153d2c6","records":1,"owner":"wow-api-transmog"},
 "BaseDocumentation.lua":{"blob":"d70833c149ecbbef0dea9c441265404eba4cc504","records":1,"owner":"wow-api-lua-environment"},
-"BattleNetDocumentation.lua":{"blob":"808a90fe3fe6f2da2362111dd38ee219db9f5614","records":41,"owner":"wow-api-social-chat"},
+"BattleNetDocumentation.lua":{"blob":"c4539491c976033c85931bd31ad3a7b21daf2d80","records":42,"owner":"wow-api-social-chat"},
 "BattleNetSharedDocumentation.lua":{"blob":"c9282a8952c8f041b8adaf7693a7a78781985f52","records":2,"owner":"wow-api-social-chat"},
 "BattlePetConstantsDocumentation.lua":{"blob":"aa816bc98a696dc3ebe2324aa9846959a1fdf60a","records":4,"owner":"wow-api-collections"},
 "BattlePetDocumentation.lua":{"blob":"5fdf4ec1b108ff8585c53d64907ef91a80efea93","records":26,"owner":"wow-api-collections"},

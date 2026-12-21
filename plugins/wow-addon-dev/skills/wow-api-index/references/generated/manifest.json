@@ -10,16 +10,16 @@
   "targets": {
     "retail": {
       "branch": "live",
-      "commit": "ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32",
-      "version": "12.1.7.71423",
+      "commit": "1b7e7107d1f403ecbffa334516e711861f8eb15e",
+      "version": "12.1.7.71586",
       "sourceFiles": 650,
-      "records": 10342,
+      "records": 10343,
       "kinds": {
         "callbacktype": 21,
         "constants": 69,
         "enumeration": 910,
         "event": 1821,
-        "function": 5202,
+        "function": 5203,
         "method": 1478,
         "precondition": 38,
         "secret": 24,
@@ -28,8 +28,8 @@
     },
     "forever": {
       "branch": "forever",
-      "commit": "28a0b3411eda620d36866662e04400b8d27cdd2f",
-      "version": "1.60.1.71427",
+      "commit": "d3c9f5a2632e742b0314bd01ac547abf30d4b8f5",
+      "version": "1.60.1.71542",
       "sourceFiles": 643,
       "records": 10261,
       "kinds": {
@@ -820,16 +820,16 @@
     {
       "owner": "wow-api-social-chat",
       "path": "wow-api-index/references/domains/wow-api-social-chat/generated/catalog.json",
-      "sha256": "af432fa6ff729eaad3c9db925a7e8d8ff0fdac8ee86f4d9ece68396b18f028bb",
+      "sha256": "75efe43b2ae78fa82d468cc5638963a083dacbdf61eaa37e6768c942316f2518",
       "targets": {
         "retail": {
-          "records": 836,
+          "records": 837,
           "kinds": {
             "callbacktype": 8,
             "constants": 3,
             "enumeration": 69,
             "event": 251,
-            "function": 438,
+            "function": 439,
             "precondition": 4,
             "structure": 63
           }
@@ -1166,11 +1166,11 @@
   ],
   "symbolIndex": {
     "path": "wow-api-index/references/generated/symbols.json",
-    "sha256": "544c3dc04fba3aac635a27173d77d64fd6312d95784edc6345622b84aae0f149"
+    "sha256": "ae2ddc6fa98a8d574527abd37c43f3600e0ffcd1529ef2572c5bda7198e69d46"
   },
   "provenance": {
     "path": "wow-api-index/references/generated/provenance.json",
-    "sha256": "7cbaafedf79c89412860c94ffc3187d3e7a94329a07d2cf2b3ab6720ec26d9f9"
+    "sha256": "ab1b511571613b9648378edd3d9cb53c45085a06f9a653053d361603954d0ea7"
   },
   "artifacts": [
     {
@@ -1255,7 +1255,7 @@
     },
     {
       "path": "wow-api-index/references/domains/wow-api-social-chat/generated/README.md",
-      "sha256": "211d1f49b57344f9a83ca7c977a755e347aa70b88e95997a5ececcb68aff1b5f"
+      "sha256": "811f2a9b8eac57c75b8c9c109c968906ce8f6d8c7263699a66f178fd5859a4ca"
     },
     {
       "path": "wow-api-spells-abilities/references/generated/README.md",
@@ -1295,7 +1295,7 @@
     },
     {
       "path": "wow-api-index/references/DOMAIN-SKILLS.md",
-      "sha256": "89620f295bfb7e92a43e8b71ed52dfe722ee6ced11d6929ee8af65971864424a"
+      "sha256": "188f5f4fa57707822ba45cf8afdbef1828dcaf0376be16a43b7cd7f61c31065e"
     },
     {
       "path": "wow-api-events/references/EVENTS-A-F.md",
