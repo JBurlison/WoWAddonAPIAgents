@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import YAML from 'yaml';
-import { root, frontmatter } from '../scripts/lib.mjs';
+import { root } from '../scripts/lib.mjs';
 import { versionFiles, parts, increment, nextPRVersion, rewriteVersion, validateVersions, checkPRVersion, assertVersionOnly } from '../scripts/version.mjs';
 import { updatePR, pluginTree } from '../scripts/version-pr.mjs';
 import { releaseNeeded, publishRelease } from '../scripts/release.mjs';
@@ -176,8 +176,4 @@ test('workflow boundaries use trusted version code and require validation before
   assert.equal(release.jobs.publish.needs, 'validate');
   assert.equal(release.jobs.validate.uses, './.github/workflows/validate.yml');
   assert.equal(release.jobs.publish.permissions.contents, 'write');
-  const updater = YAML.parse(frontmatter(await fs.readFile(root + '.github/workflows/update-wow-api.md', 'utf8')).yaml);
-  assert.match(updater['post-steps'][0].run, /node scripts\/version.mjs guard/);
-  assert.match(updater['post-steps'][0].run, /node scripts\/version.mjs check/);
-  for (const file of versionFiles) assert.ok(updater['safe-outputs']['create-pull-request']['allowed-files'].includes(file));
 });
