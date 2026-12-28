@@ -21,17 +21,29 @@ export function changedFiles(before, after) {
   }));
 }
 export function createClient({ token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN, fetcher = fetch } = {}) {
-  async function request(url, asJSON = true) {
+  async function request(url, asJSON = true, accept = 'application/vnd.github+json') {
     const isGitHubAPI = new URL(url).hostname === 'api.github.com';
-    const headers = { 'User-Agent': 'wow-addon-api-agents', ...(isGitHubAPI ? { Accept: 'application/vnd.github+json' } : {}) };
+    const headers = { 'User-Agent': 'wow-addon-api-agents', ...(isGitHubAPI ? { Accept: accept } : {}) };
     if (token && isGitHubAPI) headers.Authorization = `Bearer ${token}`;
     const response = await fetcher(url, { headers, signal: AbortSignal.timeout(60000) });
-    if (!response.ok) throw new Error(`Upstream request failed (${response.status}): ${url}`);
+    if (!response.ok) {
+      const error = new Error(`Upstream request failed (${response.status}): ${url}`);
+      error.status = response.status;
+      throw error;
+    }
     return asJSON ? response.json() : response.text();
   }
   return {
     api: endpoint => request(`https://api.github.com/${endpoint}`),
-    raw: (commit, file) => request(`https://raw.githubusercontent.com/${repository}/${commit}/${file}`, false),
+    raw: async (commit, file) => {
+      try {
+        return await request(`https://raw.githubusercontent.com/${repository}/${commit}/${file}`, false);
+      } catch (error) {
+        if (error.status !== undefined) throw error;
+        const encoded = file.split('/').map(encodeURIComponent).join('/');
+        return request(`https://api.github.com/repos/${repository}/contents/${encoded}?ref=${encodeURIComponent(commit)}`, false, 'application/vnd.github.raw+json');
+      }
+    },
   };
 }
 export async function snapshot(id, client = createClient()) {
