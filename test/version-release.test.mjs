@@ -168,7 +168,9 @@ test('release reruns do not overwrite published assets or move an existing tag',
 
 test('workflow boundaries use trusted version code and require validation before release', async () => {
   const version = YAML.parse(await fs.readFile(root + '.github/workflows/version-pr.yml', 'utf8'));
-  assert.ok(version.on.pull_request_target);
+  assert.ok(version.on.pull_request);
+  assert.equal(version.on.pull_request_target, undefined);
+  assert.match(version.jobs.version.if, /head\.repo\.full_name == github\.repository/);
   assert.equal(version.jobs.version.steps[0].with.ref, 'refs/heads/main');
   assert.equal(version.jobs.version.steps[0].with['persist-credentials'], false);
   assert.ok(version.jobs.version.steps.every(step => !step.run || step.run === 'node scripts/version-pr.mjs'));

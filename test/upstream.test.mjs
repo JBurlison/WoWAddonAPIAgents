@@ -32,6 +32,23 @@ test('tokens are not sent to raw content host',async()=>{
   assert.equal(calls[0].options.headers.Authorization,'Bearer test-token');
   assert.equal(calls[1].options.headers.Authorization,undefined);
 });
+test('raw content falls back to GitHub contents API on transport errors but not HTTP errors',async()=>{
+  const calls=[];
+  const fallbackClient=createClient({token:'test-token',fetcher:async(url,options)=>{
+    calls.push({url,options});
+    if (url.startsWith('https://raw.githubusercontent.com/')) throw new TypeError('fetch failed');
+    return {ok:true,text:async()=>'1.60.1.71619\n'};
+  }});
+  assert.equal(await fallbackClient.raw('a'.repeat(40),'version.txt'),'1.60.1.71619\n');
+  assert.equal(calls.length,2);
+  assert.equal(calls[0].options.headers.Authorization,undefined);
+  assert.match(calls[1].url,/^https:\/\/api\.github\.com\/repos\/Gethe\/wow-ui-source\/contents\/version\.txt\?ref=a{40}$/);
+  assert.equal(calls[1].options.headers.Accept,'application/vnd.github.raw+json');
+  assert.equal(calls[1].options.headers.Authorization,'Bearer test-token');
+
+  const httpFailClient=createClient({fetcher:async()=>({ok:false,status:404})});
+  await assert.rejects(httpFailClient.raw('a'.repeat(40),'version.txt'),/404/);
+});
 test('inspection pins content and does not mutate stale snapshots',async()=>{
   const registry={targets:Object.fromEntries(Object.keys(branches).map(id=>[id,{commit:'a'.repeat(40),version:'1.0.0.1',fingerprint:fingerprint(before)}]))};
   const original=structuredClone(registry);
