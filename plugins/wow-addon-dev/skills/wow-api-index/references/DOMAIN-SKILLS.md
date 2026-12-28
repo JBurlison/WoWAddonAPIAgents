@@ -50,7 +50,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `wow-api-pvp` | 201 / 200 / 108 | [source schemas](domains/wow-api-pvp/generated/README.md) |
 | `wow-api-quests` | 324 / 325 / 152 | [source schemas](domains/wow-api-quests/generated/README.md) |
 | `wow-api-reputation` | 84 / 84 / 15 | [source schemas](domains/wow-api-reputation/generated/README.md) |
-| `wow-api-social-chat` | 836 / 835 / 669 | [source schemas](domains/wow-api-social-chat/generated/README.md) |
+| `wow-api-social-chat` | 837 / 835 / 669 | [source schemas](domains/wow-api-social-chat/generated/README.md) |
 | `wow-api-transmog` | 336 / 336 / 335 | [source schemas](domains/wow-api-transmog/generated/README.md) |
 | `wow-api-weekly-rewards` | 29 / 29 / 0 | [source schemas](domains/wow-api-weekly-rewards/generated/README.md) |
 
