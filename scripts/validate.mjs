@@ -251,18 +251,8 @@ export async function validate(base = root) {
   const skills = (await fs.readdir(pluginSkillsDir)).sort();
   if (!skills.length || skills.some(name => !name.startsWith('wow-'))) errors.push('Packaged skills must contain only wow-* skills');
 
-  const workflowPath = path.join(base, '.github/workflows/update-wow-api.md');
-  try {
-    const workflow = YAML.parse(frontmatter(await fs.readFile(workflowPath, 'utf8')).yaml);
-    if (workflow.engine.id !== 'copilot' || workflow.engine.model !== 'sonnet' || workflow['timeout-minutes'] !== 20) errors.push('Unexpected update engine/model/timeout');
-    if (workflow['safe-outputs']['merge-pull-request'] || workflow.permissions.contents !== 'read') errors.push('Updater must not merge or grant agent write permissions');
-    if (workflow['safe-outputs']['create-pull-request']['max'] !== 1) errors.push('Updater must create at most one PR');
-    if (workflow.jobs?.safe_outputs?.if !== "needs.agent.result == 'success'") errors.push('Publication must require successful post-agent validation');
-  } catch (error) {
-    errors.push(`Workflow: ${error.message}`);
-  }
   if (errors.length) throw new Error(errors.join('\n'));
-  console.log(`Validated ${skills.length} packaged skills, manifests, target registry, workflow policy, and local links.`);
+  console.log(`Validated ${skills.length} packaged skills, manifests, target registry, and local links.`);
 }
 
 if (isMainModule(import.meta.url)) validate().catch(error => { console.error(error.message); process.exitCode = 1; });

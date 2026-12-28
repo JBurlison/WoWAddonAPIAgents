@@ -15,9 +15,7 @@
     "references:verify-source": "node scripts/generate-api-references.mjs --verify-source",
     "test": "node --test",
     "version:bump": "node scripts/version.mjs bump",
-    "check:upstream": "node scripts/check-upstream.mjs",
-    "check:workflow": "node scripts/compile-workflow.mjs --check",
-    "compile:workflow": "node scripts/compile-workflow.mjs"
+    "check:upstream": "node scripts/check-upstream.mjs"
   },
   "devDependencies": {
     "yaml": "2.9.1"

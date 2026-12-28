@@ -95,7 +95,7 @@ Open this repository in VS Code with Copilot and select [wow-addon](.github/agen
 | `.github/agents/ai-builder.md` | Maintained AI-builder agent definition (maintainer-only) |
 | `config/plugin.json` | Plugin identity, release metadata, and API ownership config (`config/api-owners.json`) |
 | `.github/agents/wow-addon.agent.md`, `.github/instructions/` | Generated VS Code Copilot checkout adapters |
-| `.github/workflows/` | GitHub Actions validation, release, and compiled agentic updater (`.lock.yml`) |
+| `.github/workflows/` | GitHub Actions validation, PR versioning, and release workflows |
 
 Run `npm run build` after editing `config/plugin.json`, `LICENSE`, `plugins/wow-addon-dev/agents/wow-addon.md`, or `plugins/wow-addon-dev/rules/AGENTS.md`. Host discovery catalogs remain in their required `.agents/`, `.claude-plugin/`, and `.github/plugin/` locations. They all point to the same package.
 
@@ -113,13 +113,11 @@ Multi-version addons default to shared Lua and compatibility code with separate 
 
 ## Maintenance
 
-The weekly [agentic workflow](.github/workflows/update-wow-api.md) checks upstream on Mondays at **09:17 UTC** before inference and proposes draft PRs for relevant changes using **GitHub Copilot with Sonnet**, billed through the token owner's Copilot plan and credits. It never merges automatically and defers proposals while an update PR is open. Manual runs remain available.
-
-Configure `COPILOT_GITHUB_TOKEN` with a fine-grained personal GitHub token granting **Account permissions → Copilot Requests: Read**, enable Actions PR creation, and merge the compiled workflow to the default branch. No OpenAI or Anthropic API key is required. See [automation setup](docs/AUTOMATION.md) and [contributing](CONTRIBUTING.md). Repository files alone do not configure credentials or activate a remote workflow.
+Upstream WoW API updates are checked outside GitHub Actions using `npm run check:upstream` and the reference refresh scripts documented in [automation](docs/AUTOMATION.md) and [contributing](CONTRIBUTING.md). There is no scheduled GitHub Actions updater workflow or Copilot inference secret required in the repository.
 
 See the [validation record](docs/VALIDATION.md) for tested host versions, installation results, and checks that still require GitHub or game clients.
 
-Plugin-changing PRs receive an automatic patch version bump (explicit higher versions are preserved). After merge to `main`, passing Windows/Linux and compiler checks publish a tagged GitHub release with the plugin ZIP and SHA-256 checksum. These workflows use the built-in repository token. See [versions and releases](docs/RELEASING.md) for manual version choices, fork PRs, and retries.
+Plugin-changing PRs receive an automatic patch version bump (explicit higher versions are preserved). After merge to `main`, passing Windows/Linux validation checks publish a tagged GitHub release with the plugin ZIP and SHA-256 checksum. These workflows use the built-in repository token. See [versions and releases](docs/RELEASING.md) for manual version choices, fork PRs, and retries.
 
 ## Sources and license
 
