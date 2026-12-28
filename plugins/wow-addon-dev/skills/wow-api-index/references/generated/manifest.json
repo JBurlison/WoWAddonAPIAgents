@@ -28,8 +28,8 @@
     },
     "forever": {
       "branch": "forever",
-      "commit": "d3c9f5a2632e742b0314bd01ac547abf30d4b8f5",
-      "version": "1.60.1.71542",
+      "commit": "2b3f09328bec9bc7ccc08aa3a15090d0307d86ac",
+      "version": "1.60.1.71619",
       "sourceFiles": 643,
       "records": 10261,
       "kinds": {
